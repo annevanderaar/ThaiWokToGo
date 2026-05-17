@@ -1,0 +1,65 @@
+{
+  "navigation": {
+    "title": "Authentiek Thais eten in Dokkum",
+    "call": "Bel ons op"
+  },
+  "footer": {
+    "openingHours": "Openingstijden",
+    "delivery": "Bezorgen",
+    "deliveryPrice": "€3.00 bezorgkosten in Dokkum",
+    "whatsapp": "WhatsApp ons",
+    "days": {
+      "monTue": "Ma/Di: gesloten",
+      "wedThu": "Wo/Do: 11:00 - 20:00",
+      "friSun": "Vr t/m Zo: 11:00 - 21:00"
+    },
+    "copyright": "Alle rechten voorbehouden.",
+    "madeBy": "Website gemaakt door"
+  },
+  "home": {
+    "announcement": {
+      "vacation": "Wij zijn wegens vakantie gesloten van 12 augustus t/m 26 augustus."
+    },
+    "hero": {
+      "title": "Vers Thais eten in het hart van Dokkum",
+      "subtitle": "Geniet van smaakvolle Thaise gerechten, vers bereid en ideaal om af te halen of thuis te laten bezorgen.",
+      "menu": "Bekijk menu",
+      "call": "Bel direct",
+      "todayOpen": "Vandaag geopend",
+      "todayClosed": "Vandaag gesloten",
+      "temporarilyClosed": "Tijdelijk gesloten",
+      "vacationClosed": "Wegens vakantie"
+    },
+    "features": {
+      "fresh": {
+        "title": "Verse gerechten",
+        "text": "Alle gerechten worden met zorg bereid met verse ingrediënten en herkenbare Thaise smaken."
+      },
+      "choice": {
+        "title": "Ruime keuze",
+        "text": "Van wokgerechten tot vegetarische opties. Er is voor iedereen iets lekkers te vinden."
+      },
+      "delivery": {
+        "title": "Afhalen of bezorgen",
+        "text": "Haal je bestelling op in Dokkum of laat je eten gemakkelijk thuis bezorgen."
+      }
+    },
+    "about": {
+      "label": "Over ons",
+      "title": "Authentiek Thais eten, gewoon in Dokkum",
+      "text": "Thai Wok To Go is dé plek voor smaakvolle Thaise gerechten. Of je nu snel iets wilt afhalen, thuis wilt genieten of catering zoekt. Wij maken het graag vers voor je klaar.",
+      "button": "Bekijk catering"
+    },
+    "contact": {
+      "openingHours": "Openingstijden",
+      "days": {
+        "monTue": "Ma/Di: gesloten",
+        "wedThu": "Wo/Do: 11:00 - 20:00",
+        "friSun": "Vr t/m Zo: 11:00 - 21:00"
+      },
+      "title": "Kom langs of neem contact op",
+      "delivery": "Bezorgen in Dokkum vanaf €3.00",
+      "whatsapp": "WhatsApp ons"
+    }
+  }
+}

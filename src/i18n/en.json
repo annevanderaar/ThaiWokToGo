@@ -1,0 +1,65 @@
+{
+  "navigation": {
+    "title": "Authentic Thai food in Dokkum",
+    "call": "Call us on"
+  },
+  "footer": {
+    "openingHours": "Opening hours",
+    "delivery": "Delivery",
+    "deliveryPrice": "€3.00 delivery costs in Dokkum",
+    "whatsapp": "WhatsApp us",
+    "days": {
+      "monTue": "Mon/Tue: closed",
+      "wedThu": "Wed/Thu: 11:00 AM - 08:00 PM",
+      "friSun": "Fri to Sun: 11:00 AM - 09:00 PM"
+    },
+    "copyright": "All rights reserved.",
+    "madeBy": "Website made by"
+  },
+  "home": {
+    "announcement": {
+      "vacation": "We are closed for vacation from August 12 until August 26."
+    },
+    "hero": {
+      "title": "Fresh Thai food in the heart of Dokkum",
+      "subtitle": "Enjoy flavorful Thai dishes, freshly prepared and perfect for takeaway or home delivery.",
+      "menu": "View menu",
+      "call": "Call now",
+      "todayOpen": "Open today",
+      "todayClosed": "Closed today",
+      "temporarilyClosed": "Temporarily closed",
+      "vacationClosed": "Due to vacation"
+    },
+    "features": {
+      "fresh": {
+        "title": "Fresh dishes",
+        "text": "All dishes are carefully prepared with fresh ingredients and authentic Thai flavors."
+      },
+      "choice": {
+        "title": "Wide selection",
+        "text": "From wok dishes to vegetarian options. There is something delicious for everyone."
+      },
+      "delivery": {
+        "title": "Takeaway or delivery",
+        "text": "Pick up your order in Dokkum or have your food delivered to your home."
+      }
+    },
+    "about": {
+      "label": "About us",
+      "title": "Authentic Thai food right here in Dokkum",
+      "text": "Thai Wok To Go is the place for flavorful Thai dishes. Whether you want a quick takeaway, enjoy food at home, or need catering. We prepare everything fresh for you.",
+      "button": "View catering"
+    },
+    "contact": {
+      "openingHours": "Opening hours",
+      "days": {
+        "monTue": "Mon/Tue: closed",
+        "wedThu": "Wed/Thu: 11:00 AM - 08:00 PM",
+        "friSun": "Fri to Sun: 11:00 AM - 09:00 PM"
+      },
+      "title": "Visit us or get in touch",
+      "delivery": "Delivery in Dokkum from €3.00",
+      "whatsapp": "WhatsApp us"
+    }
+  }
+}
