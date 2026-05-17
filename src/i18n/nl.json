@@ -61,5 +61,167 @@
       "delivery": "Bezorgen in Dokkum vanaf €3.00",
       "whatsapp": "WhatsApp ons"
     }
+  },
+  "menu": {
+    "hero": {
+      "title": "Menu",
+      "subtitle": "Stel uw eigen maaltijd samen of kies iets lekkers uit onze snacks en drankjes."
+    },
+    "build": {
+      "title": "Creëer uw eigen maaltijd",
+      "step1": {
+        "title": "Stap 1",
+        "subtitle": "Kies uw basis",
+        "price": "€8,50",
+        "items": {
+          "1": "Eier noedels",
+          "2": "Mihoen",
+          "3": "Rijst noodles",
+          "4": "Udon noedels",
+          "5": "Witte rijst",
+          "6": "Gewokte groentenmix"
+        },
+        "note1": "Alles inclusief ei",
+        "note2": "Extra ei €1,00"
+      },
+      "step2": {
+        "title": "Stap 2",
+        "subtitle": "Kies uw vlees",
+        "items": {
+          "1": "Kipfilet",
+          "2": "Varkensvlees",
+          "3": "Rundvlees",
+          "4": "Garnalen"
+        }
+      },
+      "step3": {
+        "title": "Stap 3",
+        "subtitle": "Kies uw groente",
+        "price": "Max. 4",
+        "items": {
+          "1": "Tauge",
+          "2": "Broccoli",
+          "3": "Paprika",
+          "4": "Ui",
+          "5": "Lente ui",
+          "6": "Baby mais",
+          "7": "Chinese-/spitskool",
+          "8": "Bamboe",
+          "9": "Champignon/shiitake",
+          "10": "Komkommer",
+          "11": "Prei",
+          "12": "Sperziebonen",
+          "13": "Wortels"
+        }
+      },
+      "step4": {
+        "title": "Stap 4",
+        "subtitle": "Kies uw saus",
+        "price": "Gratis",
+        "items": {
+          "1": "Pad Thai saus",
+          "2": "Thaise saus",
+          "3": "Rode pasta saus",
+          "4": "Chili pasta saus",
+          "5": "Kerrie saus",
+          "6": "Knoflook saus",
+          "7": "Ketjap saus",
+          "8": "Zoetzure saus",
+          "9": "Sajoer saus",
+          "10": "Oester saus",
+          "11": "Groene pastasaus"
+        }
+      }
+    },
+    "snacks": {
+      "title": "Snacks",
+      "items": {
+        "springroll": {
+          "title": "Thaise Loempia",
+          "price": "per stuk €1,50"
+        },
+        "miniSpringroll": {
+          "title": "Mini Loempia",
+          "price": "15 stuks €8,95"
+        },
+        "dimsum": {
+          "title": "Varken Dim Sum-Su Mai",
+          "price": "10 stuks €7,95"
+        },
+        "nuggets": {
+          "title": "Kipnuggets",
+          "price1": "8 stuks €4,50",
+          "price2": "incl. sauzen"
+        },
+        "shrimp": {
+          "title": "Torpedo Garnalen",
+          "price1": "10 stuks €9,95",
+          "price2": "per stuk €1,25"
+        },
+        "satay": {
+          "title": "Thaise Kipsaté",
+          "price1": "5 stuks €8,95",
+          "price2": "per stuk €2,00"
+        },
+        "ketjap": {
+          "title": "Thaise Kipketjap",
+          "price1": "5 stuks €8,95",
+          "price2": "per stuk €2,00"
+        },
+        "deal": {
+          "title": "Voordeelmenu",
+          "subtitle": "2 personen",
+          "line1": "2 Kipsaté of Kipketjap",
+          "line2": "4 Torpedo garnalen",
+          "line3": "6 Mini loempia’s",
+          "price": "€9,95"
+        },
+        "soup": {
+          "title": "Varken noedel soep",
+          "description": "Een goedgevulde maaltijdsoep met rijke varkensbouillon, zachtstoofvlees, varkensvlees balletjes, verse kruiden en keuze uit eier noedels, mihoen noedels of rijst noedels.",
+          "price": "€13,90"
+        }
+      }
+    },
+    "drinks": {
+      "title": "Drinks",
+      "all": "Alle dranken €2,50",
+      "redbull": "Redbull €3,00",
+      "deposit": "* + €0,15 statiegeld"
+    }
+  },
+  "catering": {
+    "hero": {
+      "title": "Catering",
+      "subtitle": "Op zoek naar catering voor een feestje of vergadering? Thai Wok To Go verzorgt smaakvolle Thaise catering voor kleine en grote groepen."
+    },
+    "intro": {
+      "label": "Catering vanaf 10 personen",
+      "title": "Voor feestjes, vergaderingen en groepen",
+      "text": "Wij bieden catering aan voor elke gelegenheid. Of het nou gaat om 10 personen of om 50, wij cateren iedereen.",
+      "price": "€15,00 per persoon",
+      "button": "Bel voor catering"
+    },
+    "included": {
+      "title": "Wat zit erbij?",
+      "items": {
+        "wok": "Een bakje met wok: keuze uit noodles of rijst",
+        "satay": "Kipsaté",
+        "ketjap": "Kipketjap",
+        "springrolls": "Mini loempia’s",
+        "prawnCrackers": "Kroepoek"
+      }
+    },
+    "people": {
+      "title": "Voor 10 tot 50 personen",
+      "text": "Neem contact op voor de mogelijkheden."
+    },
+    "gallery": {
+      "label": "Impressie",
+      "title": "Een beeld van onze catering",
+      "alt1": "Catering gerechten",
+      "alt2": "Mini loempia’s catering",
+      "alt3": "Wok catering"
+    }
   }
 }

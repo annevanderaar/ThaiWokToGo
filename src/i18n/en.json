@@ -61,5 +61,167 @@
       "delivery": "Delivery in Dokkum from €3.00",
       "whatsapp": "WhatsApp us"
     }
+  },
+  "menu": {
+    "hero": {
+      "title": "Menu",
+      "subtitle": "Create your own meal or choose something delicious from our snacks and drinks."
+    },
+    "build": {
+      "title": "Create your own meal",
+      "step1": {
+        "title": "Step 1",
+        "subtitle": "Choose your base",
+        "price": "€8,50",
+        "items": {
+          "1": "Egg noodles",
+          "2": "Rice vermicelli",
+          "3": "Rice noodles",
+          "4": "Udon noodles",
+          "5": "White rice",
+          "6": "Vegetable mix"
+        },
+        "note1": "Everything includes egg",
+        "note2": "Extra egg €1,00"
+      },
+      "step2": {
+        "title": "Step 2",
+        "subtitle": "Choose your meat",
+        "items": {
+          "1": "Chicken breast",
+          "2": "Pork",
+          "3": "Beef",
+          "4": "Shrimps"
+        }
+      },
+      "step3": {
+        "title": "Step 3",
+        "subtitle": "Choose your vegetables",
+        "price": "Max. 4",
+        "items": {
+          "1": "Bean sprouts",
+          "2": "Broccoli",
+          "3": "Bell pepper",
+          "4": "Onion",
+          "5": "Scallion",
+          "6": "Baby corn",
+          "7": "Chinese cabbage",
+          "8": "Bamboo",
+          "9": "Mushroom",
+          "10": "Cucumber",
+          "11": "Leek",
+          "12": "Green beans",
+          "13": "Carrots"
+        }
+      },
+      "step4": {
+        "title": "Step 4",
+        "subtitle": "Choose your sauce",
+        "price": "Free",
+        "items": {
+          "1": "Pad Thai sauce",
+          "2": "Thai sauce",
+          "3": "Red pasta sauce",
+          "4": "Chili pasta sauce",
+          "5": "Curry sauce",
+          "6": "Garlic sauce",
+          "7": "Black soy sauce",
+          "8": "Sweet & sour sauce",
+          "9": "Sayour sauce",
+          "10": "Oyster sauce",
+          "11": "Green pasta sauce"
+        }
+      }
+    },
+    "snacks": {
+      "title": "Snacks",
+      "items": {
+        "springroll": {
+          "title": "Thai spring roll",
+          "price": "per piece €1.50"
+        },
+        "miniSpringroll": {
+          "title": "Mini spring rolls",
+          "price": "15 pieces €8.95"
+        },
+        "dimsum": {
+          "title": "Pork Dim Sum-Su Mai",
+          "price": "10 pieces €7.95"
+        },
+        "nuggets": {
+          "title": "Chicken nuggets",
+          "price1": "8 pieces €4.50",
+          "price2": "including sauces"
+        },
+        "shrimp": {
+          "title": "Torpedo shrimps",
+          "price1": "10 pieces €9.95",
+          "price2": "per piece €1.25"
+        },
+        "satay": {
+          "title": "Thai chicken satay",
+          "price1": "5 pieces €8.95",
+          "price2": "per piece €2.00"
+        },
+        "ketjap": {
+          "title": "Thai chicken ketjap",
+          "price1": "5 pieces €8.95",
+          "price2": "per piece €2.00"
+        },
+        "deal": {
+          "title": "Value menu",
+          "subtitle": "2 people",
+          "line1": "2 chicken satay or chicken ketjap",
+          "line2": "4 torpedo shrimps",
+          "line3": "6 mini spring rolls",
+          "price": "€9.95"
+        },
+        "soup": {
+          "title": "Pork noodle soup",
+          "description": "A hearty meal soup with rich pork broth, tender stewed pork, pork meatballs, fresh herbs and your choice of egg noodles, rice vermicelli or rice noodles.",
+          "price": "€13.90"
+        }
+      }
+    },
+    "drinks": {
+      "title": "Drinks",
+      "all": "All drinks €2,50",
+      "redbull": "Redbull €3,00",
+      "deposit": "* + €0.15 deposit"
+    }
+  },
+  "catering": {
+    "hero": {
+      "title": "Catering",
+      "subtitle": "Looking for catering for a party or meeting? Thai Wok To Go provides flavorful Thai catering for small and large groups."
+    },
+    "intro": {
+      "label": "Catering from 10 people",
+      "title": "For parties, meetings and groups",
+      "text": "We offer catering for every occasion. Whether it is for 10 people or 50, we are happy to cater for everyone.",
+      "price": "€15.00 per person",
+      "button": "Call for catering"
+    },
+    "included": {
+      "title": "What is included?",
+      "items": {
+        "wok": "A wok meal box: choice of noodles or rice",
+        "satay": "Chicken satay",
+        "ketjap": "Chicken ketjap",
+        "springrolls": "Mini spring rolls",
+        "prawnCrackers": "Prawn crackers"
+      }
+    },
+    "people": {
+      "title": "For 10 to 50 people",
+      "text": "Contact us to discuss the possibilities."
+    },
+    "gallery": {
+      "label": "Impression",
+      "title": "A look at our catering",
+      "alt1": "Catering dishes",
+      "alt2": "Mini spring rolls catering",
+      "alt3": "Wok catering"
+    }
   }
 }
