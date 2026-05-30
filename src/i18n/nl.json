@@ -138,7 +138,7 @@
       "items": {
         "springroll": {
           "title": "Thaise Loempia",
-          "price": "per stuk €1,50"
+          "price": "per stuk €2,00"
         },
         "miniSpringroll": {
           "title": "Mini Loempia",
@@ -185,9 +185,8 @@
     },
     "drinks": {
       "title": "Drinks",
-      "all": "Alle dranken €2,50",
-      "redbull": "Redbull €3,00",
-      "deposit": "* + €0,15 statiegeld"
+      "all": "Alle dranken €2,80",
+      "redbull": "Redbull €3,00"
     }
   },
   "catering": {

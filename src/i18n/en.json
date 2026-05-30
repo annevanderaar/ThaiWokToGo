@@ -138,7 +138,7 @@
       "items": {
         "springroll": {
           "title": "Thai spring roll",
-          "price": "per piece €1.50"
+          "price": "per piece €2,00"
         },
         "miniSpringroll": {
           "title": "Mini spring rolls",
@@ -185,9 +185,8 @@
     },
     "drinks": {
       "title": "Drinks",
-      "all": "All drinks €2,50",
-      "redbull": "Redbull €3,00",
-      "deposit": "* + €0.15 deposit"
+      "all": "All drinks €2,80",
+      "redbull": "Redbull €3,00"
     }
   },
   "catering": {

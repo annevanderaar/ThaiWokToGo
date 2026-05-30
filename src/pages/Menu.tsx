@@ -309,8 +309,6 @@ export default function Menu() {
               <p className="font-extrabold text-gray-900">
                 {t("menu.drinks.redbull")}
               </p>
-
-              <p className="mt-2 text-gray-500">{t("menu.drinks.deposit")}</p>
             </div>
           </div>
         </div>
